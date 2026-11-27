@@ -1,0 +1,10 @@
+audit_id,label,type,stratum,text,comment
+C033,FASC,faux négatif,label:LVH,Sinus rhythm. Probable left atrial enlargement. RBBB and LAFB. Left ventricular hypertrophy,LAFB abbreviation read as left anterior fascicular block (FASC=1).
+C039,AFIB,faux négatif,label:LVH,Afib/flut and V-paced complexes. Probable left ventricular hypertrophy,
+C079,STT_ISCH,faux négatif,excluded,Possible atrial flutter with rapid ventricular response. *** report made without knowing patient's sex or age ***. Indeterminate frontal QRS axis. Low R(V2-V4) probably due to right ventricular hypertrophy. Inferior/lateral T changes are nonspecific. Repolarization changes may be partly due to rate/rhythm. Low QRS voltages in precordial leads. Abnormal ECG,"T changes called nonspecific (STT_ISCH=1), but repolarization 'may be partly due to rate/rhythm'; flutter only 'possible'."
+C168,STT_ISCH,faux négatif,label:STACH,Sinus tachycardia with multifocal PVCs with PACs.. Inferior/lateral T changes are nonspecific. Abnormal ECG,
+C190,AVB,faux négatif,label:LVH,Predominant 2:1 AV block. Probable left atrial enlargement. Nonspecific IVCD with LAD. Left ventricular hypertrophy,Predominant 2:1 AV block in a non-flutter rhythm read as second-degree AV block (AVB=1).
+C256,FASC,faux négatif,label:RBBB,Sinus rhythm. Borderline prolonged PR interval. RBBB and LAFB,
+C274,LVH,faux négatif,excluded,Sinus rhythm.. Prolonged QT interval. Possible left atrial abnormality. BVH with secondary repolarization abnormality. Inferior/lateral ST-T changes are probably due to ventricular hypertrophy. Abnormal ECG,Biventricular hypertrophy read as including LVH (LVH=1); ST-T changes secondary (STT_ISCH=0).
+C276,STT_ISCH,faux négatif,excluded,Sinus rhythm.. Prolonged QT interval. Possible anteroseptal infarct - age undetermined. Inferior/lateral T changes are nonspecific. Generalized low QRS voltages. Abnormal ECG,
+C292,STT_ISCH,faux négatif,excluded,Sinus rhythm. Inferior ST elevation - possible early repolarization. Borderline ECG,Inferior ST elevation stated; early repolarization only 'possible' (STT_ISCH=1).

@@ -63,13 +63,15 @@ def main():
 
     tok = build_tokenizer(cfg)
     signal_norm = dc.get("signal_norm", "lead")
+    dropf = list(dc.get("drop_features") or [])
     train_scen = SCENARIOS[tc.get("train_scenario", "full")]   # "signal_only" : référence unimodale
     train_ds = ECGMultimodalDataset(cache, "train", feat_norm, dc["text_policy"], train=True,
-                                    scenario=train_scen, signal_norm=signal_norm,
+                                    scenario=train_scen, signal_norm=signal_norm, drop_features=dropf,
                                     p_drop_text=tc["p_drop_text"], p_drop_features=tc["p_drop_features"],
                                     p_drop_leads=tc["p_drop_leads"], max_records=dc["max_train_records"])
     val_loaders = {s: make_loader(ECGMultimodalDataset(cache, "val", feat_norm, dc["text_policy"],
-                                                       scenario=SCENARIOS[s], signal_norm=signal_norm),
+                                                       scenario=SCENARIOS[s], signal_norm=signal_norm,
+                                                       drop_features=dropf),
                                   tok, cfg, shuffle=False)
                    for s in tc["val_scenarios"]}
     train_loader = make_loader(train_ds, tok, cfg, shuffle=True)

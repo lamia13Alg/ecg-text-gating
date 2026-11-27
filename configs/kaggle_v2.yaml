@@ -46,6 +46,7 @@ train:
 
 eval:
   scenarios: [full, no_text, no_features, signal_only, text_only, features_only,
-              limb6_no_text, leadI_no_text, leadsI+II_full]
+              limb6_no_text, leadI_no_text, leadsI+II_full,
+              limb6_signal_only, leadI_signal_only, leadsI+II_signal_only]
   min_pos: 10
   n_bootstrap: 200

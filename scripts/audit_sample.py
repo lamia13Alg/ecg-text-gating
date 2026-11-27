@@ -120,7 +120,7 @@ def main():
     ap.add_argument("--n_excluded", type=int, default=35)
     ap.add_argument("--n_total", type=int, default=200)
     ap.add_argument("--seed", type=int, default=2026)
-    ap.add_argument("--exclude", default=None,
+    ap.add_argument("--exclude", nargs="*", default=None,
                     help="audit_key.csv d'un audit précédent : ses comptes rendus ne sont pas retirés")
     ap.add_argument("--prefix", default="A", help="préfixe des identifiants (ex. B pour un 2e audit)")
     a = ap.parse_args()
@@ -128,7 +128,7 @@ def main():
     meta = pd.read_csv(Path(a.cache) / "meta.csv", keep_default_na=False)
     meta = meta[meta["valid"].astype(str).str.lower().eq("true") & meta["text"].str.strip().ne("")]
     if a.exclude:
-        prev_ids = set(pd.read_csv(a.exclude)["record_id"].astype(str))
+        prev_ids = set().union(*[set(pd.read_csv(f)["record_id"].astype(str)) for f in a.exclude])
         meta = meta[~meta["record_id"].astype(str).isin(prev_ids)]
         print(f"{len(prev_ids)} comptes rendus de l'audit précédent exclus")
     meta = meta.reset_index(drop=True)

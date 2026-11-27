@@ -1,0 +1,6 @@
+{
+  "finished": true,
+  "stop_reason": "early stopping",
+  "last_epoch": 18,
+  "best_val": 0.972869086523944
+}

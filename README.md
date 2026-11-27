@@ -46,7 +46,7 @@ scripts/
   export_label_definitions.py  label definitions table (CSV / LaTeX)
   make_synthetic.py        small synthetic PhysioNet-format data to test the pipeline
 configs/                   training configurations (default, kaggle, kaggle_v2, smoke test)
-notebooks/                 the 11 Kaggle notebooks used for all experiments (+ generator script)
+notebooks/                 the 15 Kaggle notebooks used for all experiments (+ generator script)
 audit/                     label audit: sample key and weights, annotations, results
 ```
 
@@ -105,12 +105,19 @@ The experiments were run with the notebooks in `notebooks/`, in order:
 8. `kaggle_8_codes_lsas` – LSAS code extraction and mapping check
 9. `kaggle_9_reentrainement_labels_v2` – retraining of all models with labels v2
 11. `kaggle_11_figures_export_final` – final figures, STT check and export of all results
+12. `kaggle_12a_revision_cpu`, `kaggle_12b_revision_gpu`, `kaggle_12c_masquage_renforce` – analyses added during revision (gate power and patient clustering, patient bootstrap, simulated text shifts and machine translation, sentence-type ablation, shift-detector comparison, recalibration curve, subgroups, measurement agreement, noise robustness, inference cost, strengthened multilingual masking)
+13. `kaggle_13_baselines` – fusion baselines (concatenation, late fusion, single shared query) and two extra seeds of the final model
+14. `kaggle_14_revision2_gpu` – reduced-lead scenarios without the 12-lead measurements, permuted reports, two more seeds of late fusion, concatenation and the signal-only model, model without interval measurements
+15. `kaggle_15_revision2_cpu` – per-class table, LSAS mapping sensitivity and MI, gate variants (non-empty reports, JS/L1 divergences, two-sample test), recalibration variants, per-label patient bootstrap, deployment strategies, text shortcut baselines (`scripts/review2.py`)
+16. `kaggle_16_audit_C_aveugle` – blinded audit sample C (300 new reports)
 
 Notebook instructions are in French.
 
 ## Label audit
 
-`audit/` contains the development audit (sample A, `audit_key_A.csv`), used to revise the rules into labels v2, and the stratified sample of 200 MIMIC-IV-ECG reports (`audit_key.csv`: strata and inverse-probability weights), the annotations (`audit_annotations.xlsx`; pre-annotated by a language model, all 200 then reviewed by a physician), and the resulting weighted precision/recall (`audit_results.csv`, `audit_disagreements.csv`). Report texts come from MIMIC-IV-ECG; as a derived database, this folder is released under the Open Data Commons Open Database License v1.0 (see `audit/LICENSE.md`).
+`audit/` contains the development audit (sample A, `audit_key_A.csv`), used to revise the rules into labels v2, and the stratified sample of 200 MIMIC-IV-ECG reports (`audit_key.csv`: strata and inverse-probability weights), the annotations (`audit_annotations.xlsx`; produced by a language model following the AHA/ACCF/HRS definitions, not reviewed by a clinician), and the resulting weighted precision/recall (`audit_results.csv`, `audit_disagreements.csv`). Report texts come from MIMIC-IV-ECG; as a derived database, this folder is released under the Open Data Commons Open Database License v1.0 (see `audit/LICENSE.md`).
+
+Audit C (`audit_key_C.csv`, `annotations_audit_C_claude.csv` and its SHA-256 checksum, `audit_C_results.csv`, `audit_C_disagreements.csv`) is a blinded check of the v2 rules on 300 new reports: the annotations were fixed, and their checksum recorded, before the rule outputs were opened. The annotator was a large language model (Claude, Anthropic) following `audit/audit_instructions.md`; it is the same annotator as for sample A, so audit C checks the implementation of the written conventions, not the clinical validity of the labels.
 
 ## Citation
 
@@ -129,3 +136,5 @@ Code: MIT (see `LICENSE`). Audit files: ODbL v1.0 (see `audit/LICENSE.md`). The 
 ## Results
 
 `results/` contains, for each of the 13 trained models (`L2_*`), the configuration, training history, calibration parameters and every metric table used in the paper (summary, per-label, degradation, gating, DeLong tests, bootstrap differences, label-shift analysis), plus the STT_ISCH lead-I check (`results/stt_check/`). Model weights and per-ECG predictions are not included.
+
+`results/revision/` holds the tables of the revision analyses (`scripts/revision_analyses.py`; sub-folders `offline`, `forward`, `masking`, `measures`, `sampling`), and `results/L3_*` the fusion baselines and the two extra seeds. Example text files contain short excerpts of MIMIC-IV-ECG (ODbL) and PTB-XL (CC BY 4.0) reports.

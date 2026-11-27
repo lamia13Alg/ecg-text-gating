@@ -1,0 +1,205 @@
+fusion,run,eval_set,strategy,auroc,f1_mimic,f1_local200
+label queries (final),L2_final_s42,mimic_internal,always text,0.986105030855981,0.8625772692448183,
+label queries (final),L2_final_s42,mimic_internal,never text,0.9735808987885565,0.7963501060786956,
+label queries (final),L2_final_s42,mimic_internal,site gate (q90),0.986105030855981,0.8625772692448183,
+label queries (final),L2_final_s42,mimic_internal,signal only,0.9723698608467021,0.7922910502810881,
+label queries (final),L2_final_s42,mimic_internal,oracle site choice,0.986105030855981,0.8625772692448183,
+label queries (final),L2_final_s42,ptbxl_external,always text,0.8254780476207612,0.44903761149510646,0.5217412028237487
+label queries (final),L2_final_s42,ptbxl_external,never text,0.9315823484391212,0.5667730886247595,0.6535579847275936
+label queries (final),L2_final_s42,ptbxl_external,site gate (q90),0.9315823484391212,0.5667730886247595,0.6535579847275936
+label queries (final),L2_final_s42,ptbxl_external,signal only,0.9277944358729843,0.5663612577472947,0.6533912045787128
+label queries (final),L2_final_s42,ptbxl_external,oracle site choice,0.9315823484391212,0.5667730886247595,0.6535579847275936
+label queries (final),L2_final_s42,lsas_external,always text,0.9457568054506454,0.6635667471659576,0.7001743886373208
+label queries (final),L2_final_s42,lsas_external,never text,0.9457085156024354,0.6677144097823333,0.7025539331368088
+label queries (final),L2_final_s42,lsas_external,site gate (q90),0.9457568054506454,0.6635667471659576,0.7001743886373208
+label queries (final),L2_final_s42,lsas_external,signal only,0.9427105013499171,0.660582794598889,0.6915594363581741
+label queries (final),L2_final_s42,lsas_external,oracle site choice,0.9457568054506454,0.6635667471659576,0.7001743886373208
+label queries (final),L2_final_s1,mimic_internal,always text,0.9859664922696545,0.8575506142780852,
+label queries (final),L2_final_s1,mimic_internal,never text,0.9730673296418406,0.7961796455846006,
+label queries (final),L2_final_s1,mimic_internal,site gate (q90),0.9859664922696545,0.8575506142780852,
+label queries (final),L2_final_s1,mimic_internal,signal only,0.971303518840868,0.7923970675648822,
+label queries (final),L2_final_s1,mimic_internal,oracle site choice,0.9859664922696545,0.8575506142780852,
+label queries (final),L2_final_s1,ptbxl_external,always text,0.8489616607221392,0.4193644648672324,0.5084262225944414
+label queries (final),L2_final_s1,ptbxl_external,never text,0.9314499679617142,0.5639527430986583,0.652602579635967
+label queries (final),L2_final_s1,ptbxl_external,site gate (q90),0.9314499679617142,0.5639527430986583,0.652602579635967
+label queries (final),L2_final_s1,ptbxl_external,signal only,0.9276347752792506,0.5682854402940953,0.6504406212296894
+label queries (final),L2_final_s1,ptbxl_external,oracle site choice,0.9314499679617142,0.5639527430986583,0.652602579635967
+label queries (final),L2_final_s1,lsas_external,always text,0.941861483729304,0.6622664777209433,0.6896305297985693
+label queries (final),L2_final_s1,lsas_external,never text,0.9418659715497311,0.6678937936162678,0.6925808576001444
+label queries (final),L2_final_s1,lsas_external,site gate (q90),0.941861483729304,0.6622664777209433,0.6896305297985693
+label queries (final),L2_final_s1,lsas_external,signal only,0.9387098332323317,0.6652621493384195,0.6869711522346552
+label queries (final),L2_final_s1,lsas_external,oracle site choice,0.9418659715497311,0.6678937936162678,0.6925808576001444
+label queries (final),L2_final_s2,mimic_internal,always text,0.9860230584051013,0.8578855986969658,
+label queries (final),L2_final_s2,mimic_internal,never text,0.9736588439292138,0.795213005185725,
+label queries (final),L2_final_s2,mimic_internal,site gate (q90),0.9860230584051013,0.8578855986969658,
+label queries (final),L2_final_s2,mimic_internal,signal only,0.971947486330838,0.7907748737216372,
+label queries (final),L2_final_s2,mimic_internal,oracle site choice,0.9860230584051013,0.8578855986969658,
+label queries (final),L2_final_s2,ptbxl_external,always text,0.8515850381511627,0.4361900833677275,0.5440638846747892
+label queries (final),L2_final_s2,ptbxl_external,never text,0.9315933733454161,0.5696662970415685,0.6559671339240112
+label queries (final),L2_final_s2,ptbxl_external,site gate (q90),0.9315933733454161,0.5696662970415685,0.6559671339240112
+label queries (final),L2_final_s2,ptbxl_external,signal only,0.9280776666552556,0.5757448513248828,0.6525267055966535
+label queries (final),L2_final_s2,ptbxl_external,oracle site choice,0.9315933733454161,0.5696662970415685,0.6559671339240112
+label queries (final),L2_final_s2,lsas_external,always text,0.9406437134740436,0.6646975265796317,0.6930213087843002
+label queries (final),L2_final_s2,lsas_external,never text,0.9406420083352577,0.6724636032062065,0.6962748592282108
+label queries (final),L2_final_s2,lsas_external,site gate (q90),0.9406437134740436,0.6646975265796317,0.6930213087843002
+label queries (final),L2_final_s2,lsas_external,signal only,0.9407014993019782,0.6641090112428595,0.6904075342288196
+label queries (final),L2_final_s2,lsas_external,oracle site choice,0.9406437134740436,0.6646975265796317,0.6930213087843002
+label queries (final),L3_final_s3,mimic_internal,always text,0.9863634668134785,0.8623006685464514,
+label queries (final),L3_final_s3,mimic_internal,never text,0.9736507611188155,0.795984830942082,
+label queries (final),L3_final_s3,mimic_internal,site gate (q90),0.9863634668134785,0.8623006685464514,
+label queries (final),L3_final_s3,mimic_internal,signal only,0.9722700019528212,0.7924415287389508,
+label queries (final),L3_final_s3,mimic_internal,oracle site choice,0.9863634668134785,0.8623006685464514,
+label queries (final),L3_final_s3,ptbxl_external,always text,0.8514573880094658,0.432446560618647,0.5411870364789574
+label queries (final),L3_final_s3,ptbxl_external,never text,0.9297081521365006,0.5768372252466553,0.6509195655041811
+label queries (final),L3_final_s3,ptbxl_external,site gate (q90),0.9297081521365006,0.5768372252466553,0.6509195655041811
+label queries (final),L3_final_s3,ptbxl_external,signal only,0.9295380572077948,0.5676913466754905,0.6489899555564899
+label queries (final),L3_final_s3,ptbxl_external,oracle site choice,0.9297081521365006,0.5768372252466553,0.6509195655041811
+label queries (final),L3_final_s3,lsas_external,always text,0.9454203600666823,0.6672357084555183,0.6977411624086401
+label queries (final),L3_final_s3,lsas_external,never text,0.9454190936469905,0.6695773538080704,0.6990876262866313
+label queries (final),L3_final_s3,lsas_external,site gate (q90),0.9454203600666823,0.6672357084555183,0.6977411624086401
+label queries (final),L3_final_s3,lsas_external,signal only,0.9433651874891499,0.6593174498197967,0.6934756790913847
+label queries (final),L3_final_s3,lsas_external,oracle site choice,0.9454203600666823,0.6672357084555183,0.6977411624086401
+label queries (final),L3_final_s4,mimic_internal,always text,0.9858301263270927,0.8606909527980178,
+label queries (final),L3_final_s4,mimic_internal,never text,0.9733481223107527,0.7944630670604841,
+label queries (final),L3_final_s4,mimic_internal,site gate (q90),0.9858301263270927,0.8606909527980178,
+label queries (final),L3_final_s4,mimic_internal,signal only,0.9719528210094593,0.792038968511383,
+label queries (final),L3_final_s4,mimic_internal,oracle site choice,0.9858301263270927,0.8606909527980178,
+label queries (final),L3_final_s4,ptbxl_external,always text,0.8461165434385255,0.42954108854453055,0.521290802510061
+label queries (final),L3_final_s4,ptbxl_external,never text,0.932051816894007,0.5614048468273517,0.6550617830106302
+label queries (final),L3_final_s4,ptbxl_external,site gate (q90),0.932051816894007,0.5614048468273517,0.6550617830106302
+label queries (final),L3_final_s4,ptbxl_external,signal only,0.9331696224261385,0.5736640492060067,0.6582642736493293
+label queries (final),L3_final_s4,ptbxl_external,oracle site choice,0.932051816894007,0.5614048468273517,0.6550617830106302
+label queries (final),L3_final_s4,lsas_external,always text,0.9388594842526361,0.6654697941473205,0.6907340818581409
+label queries (final),L3_final_s4,lsas_external,never text,0.938853732080808,0.6658757615866497,0.6942041266834097
+label queries (final),L3_final_s4,lsas_external,site gate (q90),0.9388594842526361,0.6654697941473205,0.6907340818581409
+label queries (final),L3_final_s4,lsas_external,signal only,0.9375012499160554,0.6594892709092189,0.6806864664054514
+label queries (final),L3_final_s4,lsas_external,oracle site choice,0.9388594842526361,0.6654697941473205,0.6907340818581409
+concatenation,L3_concat,mimic_internal,always text,0.9854855757310585,0.8556580548386236,
+concatenation,L3_concat,mimic_internal,never text,0.9732000166494751,0.7946090682047597,
+concatenation,L3_concat,mimic_internal,site gate (q90),0.9854855757310585,0.8556580548386236,
+concatenation,L3_concat,mimic_internal,signal only,0.9717875909744443,0.7902505708279276,
+concatenation,L3_concat,mimic_internal,oracle site choice,0.9854855757310585,0.8556580548386236,
+concatenation,L3_concat,ptbxl_external,always text,0.882689308174355,0.5231242130571515,0.6068577304925483
+concatenation,L3_concat,ptbxl_external,never text,0.9267962074824815,0.5772463561204503,0.6509970049839044
+concatenation,L3_concat,ptbxl_external,site gate (q90),0.882689308174355,0.5231242130571515,0.6068577304925483
+concatenation,L3_concat,ptbxl_external,signal only,0.9243436848523578,0.5728525696242117,0.6507331954347946
+concatenation,L3_concat,ptbxl_external,oracle site choice,0.9267962074824815,0.5772463561204503,0.6509970049839044
+concatenation,L3_concat,lsas_external,always text,0.946137515195228,0.6738973231876226,0.6924554464562133
+concatenation,L3_concat,lsas_external,never text,0.946137515195228,0.6758986965976671,0.6949236006224179
+concatenation,L3_concat,lsas_external,site gate (q90),0.946137515195228,0.6738973231876226,0.6924554464562133
+concatenation,L3_concat,lsas_external,signal only,0.9393586433574124,0.6603394333720262,0.6827862058854376
+concatenation,L3_concat,lsas_external,oracle site choice,0.946137515195228,0.6738973231876226,0.6924554464562133
+concatenation,L3_concat_s1,mimic_internal,always text,0.9853729908235045,0.8581714352518026,
+concatenation,L3_concat_s1,mimic_internal,never text,0.9729258961353018,0.7941439902274385,
+concatenation,L3_concat_s1,mimic_internal,site gate (q90),0.9853729908235045,0.8581714352518026,
+concatenation,L3_concat_s1,mimic_internal,signal only,0.9713189710693831,0.7877125227694816,
+concatenation,L3_concat_s1,mimic_internal,oracle site choice,0.9853729908235045,0.8581714352518026,
+concatenation,L3_concat_s1,ptbxl_external,always text,0.884451930583247,0.5161440625453264,0.6228315788780517
+concatenation,L3_concat_s1,ptbxl_external,never text,0.9278832467491245,0.5745774283132272,0.6585108000032168
+concatenation,L3_concat_s1,ptbxl_external,site gate (q90),0.884451930583247,0.5161440625453264,0.6228315788780517
+concatenation,L3_concat_s1,ptbxl_external,signal only,0.9250926150437409,0.5714312042430397,0.6596327966171905
+concatenation,L3_concat_s1,ptbxl_external,oracle site choice,0.9278832467491245,0.5745774283132272,0.6585108000032168
+concatenation,L3_concat_s1,lsas_external,always text,0.9437512712248874,0.6632694612714319,0.6935870984708737
+concatenation,L3_concat_s1,lsas_external,never text,0.9437512712248874,0.6696646932865408,0.6994478068478795
+concatenation,L3_concat_s1,lsas_external,site gate (q90),0.9437512712248874,0.6632694612714319,0.6935870984708737
+concatenation,L3_concat_s1,lsas_external,signal only,0.938362702114636,0.6473894894841931,0.683606940857226
+concatenation,L3_concat_s1,lsas_external,oracle site choice,0.9437512712248874,0.6632694612714319,0.6935870984708737
+concatenation,L3_concat_s2,mimic_internal,always text,0.985391353369328,0.8576574726500973,
+concatenation,L3_concat_s2,mimic_internal,never text,0.9728923189796016,0.7918424334011882,
+concatenation,L3_concat_s2,mimic_internal,site gate (q90),0.985391353369328,0.8576574726500973,
+concatenation,L3_concat_s2,mimic_internal,signal only,0.9708044783498697,0.7888301981864199,
+concatenation,L3_concat_s2,mimic_internal,oracle site choice,0.985391353369328,0.8576574726500973,
+concatenation,L3_concat_s2,ptbxl_external,always text,0.8823643632608072,0.5082167281919975,0.615573050543891
+concatenation,L3_concat_s2,ptbxl_external,never text,0.9274931927795665,0.5635101768518056,0.6545387928872228
+concatenation,L3_concat_s2,ptbxl_external,site gate (q90),0.8823643632608072,0.5082167281919975,0.615573050543891
+concatenation,L3_concat_s2,ptbxl_external,signal only,0.9258433445316686,0.5537417024878343,0.653163272889977
+concatenation,L3_concat_s2,ptbxl_external,oracle site choice,0.9274931927795665,0.5635101768518056,0.6545387928872228
+concatenation,L3_concat_s2,lsas_external,always text,0.9417610790789827,0.6677735102868358,0.6884335088404681
+concatenation,L3_concat_s2,lsas_external,never text,0.9417610790789827,0.6711179672205501,0.6894593965701926
+concatenation,L3_concat_s2,lsas_external,site gate (q90),0.9417610790789827,0.6677735102868358,0.6884335088404681
+concatenation,L3_concat_s2,lsas_external,signal only,0.9369227002890943,0.6496683072976797,0.6828104380879154
+concatenation,L3_concat_s2,lsas_external,oracle site choice,0.9417610790789827,0.6677735102868358,0.6884335088404681
+late fusion,L3_late,mimic_internal,always text,0.9828138509042691,0.8356770798086433,
+late fusion,L3_late,mimic_internal,never text,0.9720762442580541,0.7872980864253152,
+late fusion,L3_late,mimic_internal,site gate (q90),0.9828138509042691,0.8356770798086433,
+late fusion,L3_late,mimic_internal,signal only,0.9704286535830365,0.7821773800831799,
+late fusion,L3_late,mimic_internal,oracle site choice,0.9828138509042691,0.8356770798086433,
+late fusion,L3_late,ptbxl_external,always text,0.9195735779829133,0.5441325932898182,0.6551339042794371
+late fusion,L3_late,ptbxl_external,never text,0.9368833794903239,0.5967005330306056,0.672974626081828
+late fusion,L3_late,ptbxl_external,site gate (q90),0.9195735779829133,0.5441325932898182,0.6551339042794371
+late fusion,L3_late,ptbxl_external,signal only,0.9195539757614455,0.5680574247796708,0.6574041023749998
+late fusion,L3_late,ptbxl_external,oracle site choice,0.9368833794903239,0.5967005330306056,0.672974626081828
+late fusion,L3_late,lsas_external,always text,0.9530121799227714,0.6660159557925731,0.7039142148869104
+late fusion,L3_late,lsas_external,never text,0.9530121799227714,0.688291515907309,0.7061632875643469
+late fusion,L3_late,lsas_external,site gate (q90),0.9530121799227714,0.6660159557925731,0.7039142148869104
+late fusion,L3_late,lsas_external,signal only,0.9260455390131479,0.6499875318726289,0.6547149877804873
+late fusion,L3_late,lsas_external,oracle site choice,0.9530121799227714,0.6660159557925731,0.7039142148869104
+late fusion,L3_late_s1,mimic_internal,always text,0.9830635824202283,0.8327963783374525,
+late fusion,L3_late_s1,mimic_internal,never text,0.972483548147236,0.7901864862967947,
+late fusion,L3_late_s1,mimic_internal,site gate (q90),0.9830635824202283,0.8327963783374525,
+late fusion,L3_late_s1,mimic_internal,signal only,0.9701280438522578,0.7843618676766672,
+late fusion,L3_late_s1,mimic_internal,oracle site choice,0.9830635824202283,0.8327963783374525,
+late fusion,L3_late_s1,ptbxl_external,always text,0.9176485988411021,0.549570944579079,0.6516584670063207
+late fusion,L3_late_s1,ptbxl_external,never text,0.9354581646200439,0.5916609425463959,0.6656339741321667
+late fusion,L3_late_s1,ptbxl_external,site gate (q90),0.9176485988411021,0.549570944579079,0.6516584670063207
+late fusion,L3_late_s1,ptbxl_external,signal only,0.915306442879494,0.5577093273263373,0.6421865017855785
+late fusion,L3_late_s1,ptbxl_external,oracle site choice,0.9354581646200439,0.5916609425463959,0.6656339741321667
+late fusion,L3_late_s1,lsas_external,always text,0.9516122967719163,0.6787122696434591,0.7048937370239164
+late fusion,L3_late_s1,lsas_external,never text,0.9516122967719163,0.6933351583206303,0.7056123221350238
+late fusion,L3_late_s1,lsas_external,site gate (q90),0.9516122967719163,0.6787122696434591,0.7048937370239164
+late fusion,L3_late_s1,lsas_external,signal only,0.9232123739801524,0.6504544408896632,0.6530297662878561
+late fusion,L3_late_s1,lsas_external,oracle site choice,0.9516122967719163,0.6787122696434591,0.7048937370239164
+late fusion,L3_late_s2,mimic_internal,always text,0.9830235727835263,0.836241010511215,
+late fusion,L3_late_s2,mimic_internal,never text,0.9725791086281613,0.7934350845374861,
+late fusion,L3_late_s2,mimic_internal,site gate (q90),0.9830235727835263,0.836241010511215,
+late fusion,L3_late_s2,mimic_internal,signal only,0.9712554664253268,0.7883232355062244,
+late fusion,L3_late_s2,mimic_internal,oracle site choice,0.9830235727835263,0.836241010511215,
+late fusion,L3_late_s2,ptbxl_external,always text,0.9211398067306887,0.5587104294815555,0.6623270685195731
+late fusion,L3_late_s2,ptbxl_external,never text,0.9362795256562965,0.5931950631332783,0.6699301648642346
+late fusion,L3_late_s2,ptbxl_external,site gate (q90),0.9211398067306887,0.5587104294815555,0.6623270685195731
+late fusion,L3_late_s2,ptbxl_external,signal only,0.9190798725256265,0.579117351141143,0.6533054303223371
+late fusion,L3_late_s2,ptbxl_external,oracle site choice,0.9362795256562965,0.5931950631332783,0.6699301648642346
+late fusion,L3_late_s2,lsas_external,always text,0.9496989784354055,0.6923416055377587,0.7100664743987456
+late fusion,L3_late_s2,lsas_external,never text,0.9496989784354055,0.6908907691315707,0.7120611334181196
+late fusion,L3_late_s2,lsas_external,site gate (q90),0.9496989784354055,0.6923416055377587,0.7100664743987456
+late fusion,L3_late_s2,lsas_external,signal only,0.9257116832187956,0.6532836204225762,0.6635343005267677
+late fusion,L3_late_s2,lsas_external,oracle site choice,0.9496989784354055,0.6923416055377587,0.7100664743987456
+single shared query,L3_cls_attention,mimic_internal,always text,0.9864032271145795,0.8622582587429732,
+single shared query,L3_cls_attention,mimic_internal,never text,0.974076002284323,0.7970834213204888,
+single shared query,L3_cls_attention,mimic_internal,site gate (q90),0.9864032271145795,0.8622582587429732,
+single shared query,L3_cls_attention,mimic_internal,signal only,0.972287131664772,0.7910783453954491,
+single shared query,L3_cls_attention,mimic_internal,oracle site choice,0.9864032271145795,0.8622582587429732,
+single shared query,L3_cls_attention,ptbxl_external,always text,0.8619205852881845,0.4623825063586853,0.5708978899398212
+single shared query,L3_cls_attention,ptbxl_external,never text,0.9251227370421561,0.5730657716511639,0.6509636671864846
+single shared query,L3_cls_attention,ptbxl_external,site gate (q90),0.9251227370421561,0.5730657716511639,0.6509636671864846
+single shared query,L3_cls_attention,ptbxl_external,signal only,0.9232547463389456,0.5579523726949346,0.654084665092725
+single shared query,L3_cls_attention,ptbxl_external,oracle site choice,0.9251227370421561,0.5730657716511639,0.6509636671864846
+single shared query,L3_cls_attention,lsas_external,always text,0.9444951593853309,0.6700243562584556,0.6958199280167655
+single shared query,L3_cls_attention,lsas_external,never text,0.9444951593853309,0.6678799097587722,0.6982524284151607
+single shared query,L3_cls_attention,lsas_external,site gate (q90),0.9444951593853309,0.6700243562584556,0.6958199280167655
+single shared query,L3_cls_attention,lsas_external,signal only,0.94058658352677,0.651488647828389,0.6846983954840571
+single shared query,L3_cls_attention,lsas_external,oracle site choice,0.9444951593853309,0.6700243562584556,0.6958199280167655
+reliable measurements only,L3_mesures_fiables,mimic_internal,always text,0.986343224294767,0.858956120550139,
+reliable measurements only,L3_mesures_fiables,mimic_internal,never text,0.9735701617304997,0.7934910823252309,
+reliable measurements only,L3_mesures_fiables,mimic_internal,site gate (q90),0.986343224294767,0.858956120550139,
+reliable measurements only,L3_mesures_fiables,mimic_internal,signal only,0.9724839473365251,0.7879428976306143,
+reliable measurements only,L3_mesures_fiables,mimic_internal,oracle site choice,0.986343224294767,0.858956120550139,
+reliable measurements only,L3_mesures_fiables,ptbxl_external,always text,0.8601446277573644,0.4584065243952176,0.5530483942297791
+reliable measurements only,L3_mesures_fiables,ptbxl_external,never text,0.9304798577583877,0.5697344108004451,0.6524377059476899
+reliable measurements only,L3_mesures_fiables,ptbxl_external,site gate (q90),0.9304798577583877,0.5697344108004451,0.6524377059476899
+reliable measurements only,L3_mesures_fiables,ptbxl_external,signal only,0.9287676229002962,0.5642235996073078,0.6535704573209844
+reliable measurements only,L3_mesures_fiables,ptbxl_external,oracle site choice,0.9304798577583877,0.5697344108004451,0.6524377059476899
+reliable measurements only,L3_mesures_fiables,lsas_external,always text,0.9447774423015517,0.6580383798604865,0.6879053483487436
+reliable measurements only,L3_mesures_fiables,lsas_external,never text,0.9447561297505261,0.6664006203017961,0.6916594716263211
+reliable measurements only,L3_mesures_fiables,lsas_external,site gate (q90),0.9447774423015517,0.6580383798604865,0.6879053483487436
+reliable measurements only,L3_mesures_fiables,lsas_external,signal only,0.9435647318774212,0.6544655610792809,0.6850267008545453
+reliable measurements only,L3_mesures_fiables,lsas_external,oracle site choice,0.9447774423015517,0.6580383798604865,0.6879053483487436
+signal only,L2_signal_seul,mimic_internal,signal only,0.9728626747715089,0.7949192063616549,
+signal only,L2_signal_seul,ptbxl_external,signal only,0.9315165852579913,0.558929346811232,0.6566159926405912
+signal only,L2_signal_seul,lsas_external,signal only,0.9384350007114104,0.662914835206786,0.683516011484074
+signal only,L3_signal_seul_s1,mimic_internal,signal only,0.9726987668695393,0.7914996840966846,
+signal only,L3_signal_seul_s1,ptbxl_external,signal only,0.9305525168018224,0.5708519684977936,0.657251463923904
+signal only,L3_signal_seul_s1,lsas_external,signal only,0.9381961914201389,0.6642945821961564,0.6808455844138208
+signal only,L3_signal_seul_s2,mimic_internal,signal only,0.9723670948488246,0.7920840913036294,
+signal only,L3_signal_seul_s2,ptbxl_external,signal only,0.9354097445771921,0.5830028948506344,0.6620464942004107
+signal only,L3_signal_seul_s2,lsas_external,signal only,0.945472473166894,0.670617475054297,0.6878106647444973

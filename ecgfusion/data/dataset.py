@@ -50,6 +50,8 @@ SCENARIOS = {
                                   leads=LEAD_SUBSETS["limb6"]),
     "leadI_signal_only": Scenario("leadI_signal_only", use_text=False, use_features=False,
                                   leads=LEAD_SUBSETS["I"]),
+    "leadsI+II_signal_only": Scenario("leadsI+II_signal_only", use_text=False, use_features=False,
+                                      leads=LEAD_SUBSETS["I+II"]),
 }
 
 
@@ -85,10 +87,14 @@ class ECGMultimodalDataset(Dataset):
     def __init__(self, cache_dir: str, split: str | None, feat_norm: FeatureNormalizer,
                  text_policy: str = "full", train: bool = False, scenario: Scenario | None = None,
                  p_drop_text: float = 0.3, p_drop_features: float = 0.2, p_drop_leads: float = 0.3,
-                 max_records: int | None = None, signal_norm: str = "lead"):
+                 max_records: int | None = None, signal_norm: str = "lead", drop_features=()):
         d = Path(cache_dir)
         self.signals = np.load(d / "signals.npy", mmap_mode="r")
         feats = np.load(d / "features.npy")
+        if drop_features:  # mesures retirées (ablation) : traitées comme non mesurables
+            from ecgfusion.signal_processing import FEATURE_NAMES
+            feats = feats.astype(np.float32, copy=True)
+            feats[:, [FEATURE_NAMES.index(f) for f in drop_features]] = np.nan
         labels = np.load(d / "labels.npy")
         meta = pd.read_csv(d / "meta.csv", keep_default_na=False)
         mask = meta["valid"].astype(str).str.lower().eq("true").to_numpy().copy()

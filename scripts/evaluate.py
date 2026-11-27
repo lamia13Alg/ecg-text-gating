@@ -58,7 +58,7 @@ def main():
     feat_norm = FeatureNormalizer.load(run / "feature_norm.json")
     calib = json.load(open(run / "calibration.json"))
     scen_names = args.scenarios or cfg["eval"]["scenarios"]
-    if "no_signal" not in scen_names:
+    if args.scenarios is None and "no_signal" not in scen_names:
         scen_names = list(scen_names) + ["no_signal"]
 
     per_label, summary, attn_rows = [], [], []
@@ -70,7 +70,8 @@ def main():
             sc = SCENARIOS[sname]
             ds = ECGMultimodalDataset(spec["cache"], spec["split"], feat_norm,
                                       text_policy=cfg["data"]["text_policy"], scenario=sc,
-                                      signal_norm=cfg["data"].get("signal_norm", "lead"))
+                                      signal_norm=cfg["data"].get("signal_norm", "lead"),
+                                      drop_features=list(cfg["data"].get("drop_features") or []))
             if len(ds) == 0:
                 continue
             r = predict(model, make_loader(ds, tok, cfg, shuffle=False), device, return_attention=True)

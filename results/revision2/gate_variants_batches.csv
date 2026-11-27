@@ -1,0 +1,673 @@
+run,eval_set,environment,divergence,population,q,batch,drop_rate
+L2_final_s42,mimic_internal,original,skl,all ECGs,90,200,0.006666666666666667
+L2_final_s42,mimic_internal,original,skl,all ECGs,95,200,0.0
+L2_final_s42,mimic_internal,original,skl,non-empty reports,90,200,0.01
+L2_final_s42,mimic_internal,original,skl,non-empty reports,95,200,0.0033333333333333335
+L2_final_s42,mimic_internal,original,js,all ECGs,90,200,0.006666666666666667
+L2_final_s42,mimic_internal,original,js,all ECGs,95,200,0.0
+L2_final_s42,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_final_s42,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L2_final_s42,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_final_s42,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_final_s42,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0
+L2_final_s42,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L2_final_s42,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_final_s42,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_final_s42,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0
+L2_final_s42,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L2_final_s42,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_final_s42,ptbxl_external,original,skl,all ECGs,95,200,0.9833333333333333
+L2_final_s42,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L2_final_s42,ptbxl_external,original,skl,non-empty reports,95,200,0.9766666666666667
+L2_final_s42,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_final_s42,ptbxl_external,original,js,all ECGs,95,200,1.0
+L2_final_s42,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_final_s42,ptbxl_external,original,js,non-empty reports,95,200,0.97
+L2_final_s42,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.45666666666666667
+L2_final_s42,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.16333333333333333
+L2_final_s42,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_final_s42,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.9866666666666667
+L2_final_s42,ptbxl_external,half reports missing,js,all ECGs,90,200,0.6433333333333333
+L2_final_s42,ptbxl_external,half reports missing,js,all ECGs,95,200,0.21
+L2_final_s42,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_final_s42,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.9666666666666667
+L2_final_s1,mimic_internal,original,skl,all ECGs,90,200,0.0
+L2_final_s1,mimic_internal,original,skl,all ECGs,95,200,0.0
+L2_final_s1,mimic_internal,original,skl,non-empty reports,90,200,0.0
+L2_final_s1,mimic_internal,original,skl,non-empty reports,95,200,0.006666666666666667
+L2_final_s1,mimic_internal,original,js,all ECGs,90,200,0.006666666666666667
+L2_final_s1,mimic_internal,original,js,all ECGs,95,200,0.0
+L2_final_s1,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_final_s1,mimic_internal,original,js,non-empty reports,95,200,0.0
+L2_final_s1,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_final_s1,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_final_s1,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0
+L2_final_s1,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.006666666666666667
+L2_final_s1,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_final_s1,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_final_s1,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0033333333333333335
+L2_final_s1,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L2_final_s1,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_final_s1,ptbxl_external,original,skl,all ECGs,95,200,1.0
+L2_final_s1,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L2_final_s1,ptbxl_external,original,skl,non-empty reports,95,200,1.0
+L2_final_s1,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_final_s1,ptbxl_external,original,js,all ECGs,95,200,1.0
+L2_final_s1,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_final_s1,ptbxl_external,original,js,non-empty reports,95,200,1.0
+L2_final_s1,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.7533333333333333
+L2_final_s1,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.65
+L2_final_s1,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_final_s1,ptbxl_external,half reports missing,skl,non-empty reports,95,200,1.0
+L2_final_s1,ptbxl_external,half reports missing,js,all ECGs,90,200,0.9233333333333333
+L2_final_s1,ptbxl_external,half reports missing,js,all ECGs,95,200,0.8266666666666667
+L2_final_s1,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_final_s1,ptbxl_external,half reports missing,js,non-empty reports,95,200,1.0
+L2_final_s2,mimic_internal,original,skl,all ECGs,90,200,0.006666666666666667
+L2_final_s2,mimic_internal,original,skl,all ECGs,95,200,0.006666666666666667
+L2_final_s2,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L2_final_s2,mimic_internal,original,skl,non-empty reports,95,200,0.006666666666666667
+L2_final_s2,mimic_internal,original,js,all ECGs,90,200,0.0033333333333333335
+L2_final_s2,mimic_internal,original,js,all ECGs,95,200,0.0033333333333333335
+L2_final_s2,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_final_s2,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L2_final_s2,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_final_s2,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_final_s2,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0033333333333333335
+L2_final_s2,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.016666666666666666
+L2_final_s2,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_final_s2,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_final_s2,mimic_internal,half reports missing,js,non-empty reports,90,200,0.006666666666666667
+L2_final_s2,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L2_final_s2,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_final_s2,ptbxl_external,original,skl,all ECGs,95,200,0.9633333333333334
+L2_final_s2,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L2_final_s2,ptbxl_external,original,skl,non-empty reports,95,200,0.9533333333333334
+L2_final_s2,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_final_s2,ptbxl_external,original,js,all ECGs,95,200,1.0
+L2_final_s2,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_final_s2,ptbxl_external,original,js,non-empty reports,95,200,1.0
+L2_final_s2,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.7033333333333334
+L2_final_s2,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.12666666666666668
+L2_final_s2,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_final_s2,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.9366666666666666
+L2_final_s2,ptbxl_external,half reports missing,js,all ECGs,90,200,0.8
+L2_final_s2,ptbxl_external,half reports missing,js,all ECGs,95,200,0.37333333333333335
+L2_final_s2,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_final_s2,ptbxl_external,half reports missing,js,non-empty reports,95,200,1.0
+L3_final_s3,mimic_internal,original,skl,all ECGs,90,200,0.01
+L3_final_s3,mimic_internal,original,skl,all ECGs,95,200,0.0033333333333333335
+L3_final_s3,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L3_final_s3,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L3_final_s3,mimic_internal,original,js,all ECGs,90,200,0.01
+L3_final_s3,mimic_internal,original,js,all ECGs,95,200,0.0033333333333333335
+L3_final_s3,mimic_internal,original,js,non-empty reports,90,200,0.006666666666666667
+L3_final_s3,mimic_internal,original,js,non-empty reports,95,200,0.0
+L3_final_s3,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_final_s3,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_final_s3,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.006666666666666667
+L3_final_s3,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0
+L3_final_s3,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_final_s3,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_final_s3,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0
+L3_final_s3,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L3_final_s3,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L3_final_s3,ptbxl_external,original,skl,all ECGs,95,200,0.9966666666666667
+L3_final_s3,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L3_final_s3,ptbxl_external,original,skl,non-empty reports,95,200,1.0
+L3_final_s3,ptbxl_external,original,js,all ECGs,90,200,1.0
+L3_final_s3,ptbxl_external,original,js,all ECGs,95,200,0.9966666666666667
+L3_final_s3,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L3_final_s3,ptbxl_external,original,js,non-empty reports,95,200,1.0
+L3_final_s3,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.4066666666666667
+L3_final_s3,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.25666666666666665
+L3_final_s3,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L3_final_s3,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.99
+L3_final_s3,ptbxl_external,half reports missing,js,all ECGs,90,200,0.6233333333333333
+L3_final_s3,ptbxl_external,half reports missing,js,all ECGs,95,200,0.37333333333333335
+L3_final_s3,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L3_final_s3,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.9966666666666667
+L3_final_s4,mimic_internal,original,skl,all ECGs,90,200,0.0033333333333333335
+L3_final_s4,mimic_internal,original,skl,all ECGs,95,200,0.0033333333333333335
+L3_final_s4,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L3_final_s4,mimic_internal,original,skl,non-empty reports,95,200,0.0033333333333333335
+L3_final_s4,mimic_internal,original,js,all ECGs,90,200,0.01
+L3_final_s4,mimic_internal,original,js,all ECGs,95,200,0.0
+L3_final_s4,mimic_internal,original,js,non-empty reports,90,200,0.006666666666666667
+L3_final_s4,mimic_internal,original,js,non-empty reports,95,200,0.0
+L3_final_s4,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_final_s4,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_final_s4,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0
+L3_final_s4,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L3_final_s4,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_final_s4,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_final_s4,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0
+L3_final_s4,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L3_final_s4,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L3_final_s4,ptbxl_external,original,skl,all ECGs,95,200,0.98
+L3_final_s4,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L3_final_s4,ptbxl_external,original,skl,non-empty reports,95,200,0.9066666666666666
+L3_final_s4,ptbxl_external,original,js,all ECGs,90,200,1.0
+L3_final_s4,ptbxl_external,original,js,all ECGs,95,200,0.9966666666666667
+L3_final_s4,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L3_final_s4,ptbxl_external,original,js,non-empty reports,95,200,0.97
+L3_final_s4,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.36333333333333334
+L3_final_s4,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.10333333333333333
+L3_final_s4,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L3_final_s4,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.9166666666666666
+L3_final_s4,ptbxl_external,half reports missing,js,all ECGs,90,200,0.6566666666666666
+L3_final_s4,ptbxl_external,half reports missing,js,all ECGs,95,200,0.21333333333333335
+L3_final_s4,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L3_final_s4,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.9466666666666667
+L2_bce_s42,mimic_internal,original,skl,all ECGs,90,200,0.0
+L2_bce_s42,mimic_internal,original,skl,all ECGs,95,200,0.0033333333333333335
+L2_bce_s42,mimic_internal,original,skl,non-empty reports,90,200,0.006666666666666667
+L2_bce_s42,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L2_bce_s42,mimic_internal,original,js,all ECGs,90,200,0.0
+L2_bce_s42,mimic_internal,original,js,all ECGs,95,200,0.013333333333333334
+L2_bce_s42,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_bce_s42,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L2_bce_s42,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_bce_s42,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_bce_s42,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0
+L2_bce_s42,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.006666666666666667
+L2_bce_s42,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_bce_s42,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_bce_s42,mimic_internal,half reports missing,js,non-empty reports,90,200,0.01
+L2_bce_s42,mimic_internal,half reports missing,js,non-empty reports,95,200,0.01
+L2_bce_s42,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_bce_s42,ptbxl_external,original,skl,all ECGs,95,200,1.0
+L2_bce_s42,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L2_bce_s42,ptbxl_external,original,skl,non-empty reports,95,200,1.0
+L2_bce_s42,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_bce_s42,ptbxl_external,original,js,all ECGs,95,200,1.0
+L2_bce_s42,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_bce_s42,ptbxl_external,original,js,non-empty reports,95,200,1.0
+L2_bce_s42,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.5233333333333333
+L2_bce_s42,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.34
+L2_bce_s42,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_bce_s42,ptbxl_external,half reports missing,skl,non-empty reports,95,200,1.0
+L2_bce_s42,ptbxl_external,half reports missing,js,all ECGs,90,200,0.9533333333333334
+L2_bce_s42,ptbxl_external,half reports missing,js,all ECGs,95,200,0.9633333333333334
+L2_bce_s42,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_bce_s42,ptbxl_external,half reports missing,js,non-empty reports,95,200,1.0
+L2_bce_s1,mimic_internal,original,skl,all ECGs,90,200,0.0033333333333333335
+L2_bce_s1,mimic_internal,original,skl,all ECGs,95,200,0.0
+L2_bce_s1,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L2_bce_s1,mimic_internal,original,skl,non-empty reports,95,200,0.0033333333333333335
+L2_bce_s1,mimic_internal,original,js,all ECGs,90,200,0.006666666666666667
+L2_bce_s1,mimic_internal,original,js,all ECGs,95,200,0.013333333333333334
+L2_bce_s1,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_bce_s1,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L2_bce_s1,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_bce_s1,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_bce_s1,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.03
+L2_bce_s1,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L2_bce_s1,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_bce_s1,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_bce_s1,mimic_internal,half reports missing,js,non-empty reports,90,200,0.01
+L2_bce_s1,mimic_internal,half reports missing,js,non-empty reports,95,200,0.006666666666666667
+L2_bce_s1,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_bce_s1,ptbxl_external,original,skl,all ECGs,95,200,0.97
+L2_bce_s1,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L2_bce_s1,ptbxl_external,original,skl,non-empty reports,95,200,0.9366666666666666
+L2_bce_s1,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_bce_s1,ptbxl_external,original,js,all ECGs,95,200,1.0
+L2_bce_s1,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_bce_s1,ptbxl_external,original,js,non-empty reports,95,200,1.0
+L2_bce_s1,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.25333333333333335
+L2_bce_s1,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.10333333333333333
+L2_bce_s1,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_bce_s1,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.92
+L2_bce_s1,ptbxl_external,half reports missing,js,all ECGs,90,200,0.89
+L2_bce_s1,ptbxl_external,half reports missing,js,all ECGs,95,200,0.8466666666666667
+L2_bce_s1,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_bce_s1,ptbxl_external,half reports missing,js,non-empty reports,95,200,1.0
+L2_bce_s2,mimic_internal,original,skl,all ECGs,90,200,0.0033333333333333335
+L2_bce_s2,mimic_internal,original,skl,all ECGs,95,200,0.0
+L2_bce_s2,mimic_internal,original,skl,non-empty reports,90,200,0.0
+L2_bce_s2,mimic_internal,original,skl,non-empty reports,95,200,0.006666666666666667
+L2_bce_s2,mimic_internal,original,js,all ECGs,90,200,0.0
+L2_bce_s2,mimic_internal,original,js,all ECGs,95,200,0.0
+L2_bce_s2,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_bce_s2,mimic_internal,original,js,non-empty reports,95,200,0.006666666666666667
+L2_bce_s2,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_bce_s2,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_bce_s2,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0
+L2_bce_s2,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0
+L2_bce_s2,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_bce_s2,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_bce_s2,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0
+L2_bce_s2,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0033333333333333335
+L2_bce_s2,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_bce_s2,ptbxl_external,original,skl,all ECGs,95,200,0.98
+L2_bce_s2,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L2_bce_s2,ptbxl_external,original,skl,non-empty reports,95,200,0.9633333333333334
+L2_bce_s2,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_bce_s2,ptbxl_external,original,js,all ECGs,95,200,1.0
+L2_bce_s2,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_bce_s2,ptbxl_external,original,js,non-empty reports,95,200,1.0
+L2_bce_s2,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.25333333333333335
+L2_bce_s2,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.12333333333333334
+L2_bce_s2,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_bce_s2,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.95
+L2_bce_s2,ptbxl_external,half reports missing,js,all ECGs,90,200,0.6966666666666667
+L2_bce_s2,ptbxl_external,half reports missing,js,all ECGs,95,200,0.5966666666666667
+L2_bce_s2,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_bce_s2,ptbxl_external,half reports missing,js,non-empty reports,95,200,1.0
+L2_z_s42,mimic_internal,original,skl,all ECGs,90,200,0.013333333333333334
+L2_z_s42,mimic_internal,original,skl,all ECGs,95,200,0.0033333333333333335
+L2_z_s42,mimic_internal,original,skl,non-empty reports,90,200,0.006666666666666667
+L2_z_s42,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L2_z_s42,mimic_internal,original,js,all ECGs,90,200,0.0
+L2_z_s42,mimic_internal,original,js,all ECGs,95,200,0.0
+L2_z_s42,mimic_internal,original,js,non-empty reports,90,200,0.0
+L2_z_s42,mimic_internal,original,js,non-empty reports,95,200,0.0
+L2_z_s42,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_z_s42,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_z_s42,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0033333333333333335
+L2_z_s42,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0
+L2_z_s42,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_z_s42,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_z_s42,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0
+L2_z_s42,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0033333333333333335
+L2_z_s42,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_z_s42,ptbxl_external,original,skl,all ECGs,95,200,0.9433333333333334
+L2_z_s42,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L2_z_s42,ptbxl_external,original,skl,non-empty reports,95,200,0.8366666666666667
+L2_z_s42,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_z_s42,ptbxl_external,original,js,all ECGs,95,200,0.98
+L2_z_s42,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_z_s42,ptbxl_external,original,js,non-empty reports,95,200,0.92
+L2_z_s42,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.16333333333333333
+L2_z_s42,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.06666666666666667
+L2_z_s42,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_z_s42,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.77
+L2_z_s42,ptbxl_external,half reports missing,js,all ECGs,90,200,0.36666666666666664
+L2_z_s42,ptbxl_external,half reports missing,js,all ECGs,95,200,0.09666666666666666
+L2_z_s42,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_z_s42,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.9233333333333333
+L2_z_s1,mimic_internal,original,skl,all ECGs,90,200,0.01
+L2_z_s1,mimic_internal,original,skl,all ECGs,95,200,0.0
+L2_z_s1,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L2_z_s1,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L2_z_s1,mimic_internal,original,js,all ECGs,90,200,0.0
+L2_z_s1,mimic_internal,original,js,all ECGs,95,200,0.0
+L2_z_s1,mimic_internal,original,js,non-empty reports,90,200,0.0
+L2_z_s1,mimic_internal,original,js,non-empty reports,95,200,0.0
+L2_z_s1,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_z_s1,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_z_s1,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.006666666666666667
+L2_z_s1,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L2_z_s1,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_z_s1,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_z_s1,mimic_internal,half reports missing,js,non-empty reports,90,200,0.006666666666666667
+L2_z_s1,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0033333333333333335
+L2_z_s1,ptbxl_external,original,skl,all ECGs,90,200,0.99
+L2_z_s1,ptbxl_external,original,skl,all ECGs,95,200,0.5966666666666667
+L2_z_s1,ptbxl_external,original,skl,non-empty reports,90,200,0.9533333333333334
+L2_z_s1,ptbxl_external,original,skl,non-empty reports,95,200,0.36666666666666664
+L2_z_s1,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_z_s1,ptbxl_external,original,js,all ECGs,95,200,0.7366666666666667
+L2_z_s1,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_z_s1,ptbxl_external,original,js,non-empty reports,95,200,0.57
+L2_z_s1,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.03666666666666667
+L2_z_s1,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.0033333333333333335
+L2_z_s1,ptbxl_external,half reports missing,skl,non-empty reports,90,200,0.96
+L2_z_s1,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.37666666666666665
+L2_z_s1,ptbxl_external,half reports missing,js,all ECGs,90,200,0.21
+L2_z_s1,ptbxl_external,half reports missing,js,all ECGs,95,200,0.01
+L2_z_s1,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_z_s1,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.6333333333333333
+L2_z_s2,mimic_internal,original,skl,all ECGs,90,200,0.0
+L2_z_s2,mimic_internal,original,skl,all ECGs,95,200,0.013333333333333334
+L2_z_s2,mimic_internal,original,skl,non-empty reports,90,200,0.006666666666666667
+L2_z_s2,mimic_internal,original,skl,non-empty reports,95,200,0.0033333333333333335
+L2_z_s2,mimic_internal,original,js,all ECGs,90,200,0.013333333333333334
+L2_z_s2,mimic_internal,original,js,all ECGs,95,200,0.006666666666666667
+L2_z_s2,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_z_s2,mimic_internal,original,js,non-empty reports,95,200,0.0
+L2_z_s2,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_z_s2,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_z_s2,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0033333333333333335
+L2_z_s2,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0
+L2_z_s2,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_z_s2,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_z_s2,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0033333333333333335
+L2_z_s2,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L2_z_s2,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_z_s2,ptbxl_external,original,skl,all ECGs,95,200,0.9266666666666666
+L2_z_s2,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L2_z_s2,ptbxl_external,original,skl,non-empty reports,95,200,0.82
+L2_z_s2,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_z_s2,ptbxl_external,original,js,all ECGs,95,200,0.96
+L2_z_s2,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_z_s2,ptbxl_external,original,js,non-empty reports,95,200,0.92
+L2_z_s2,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.13666666666666666
+L2_z_s2,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.05333333333333334
+L2_z_s2,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_z_s2,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.85
+L2_z_s2,ptbxl_external,half reports missing,js,all ECGs,90,200,0.45
+L2_z_s2,ptbxl_external,half reports missing,js,all ECGs,95,200,0.1
+L2_z_s2,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_z_s2,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.89
+L2_z_bce,mimic_internal,original,skl,all ECGs,90,200,0.0033333333333333335
+L2_z_bce,mimic_internal,original,skl,all ECGs,95,200,0.0033333333333333335
+L2_z_bce,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L2_z_bce,mimic_internal,original,skl,non-empty reports,95,200,0.0033333333333333335
+L2_z_bce,mimic_internal,original,js,all ECGs,90,200,0.013333333333333334
+L2_z_bce,mimic_internal,original,js,all ECGs,95,200,0.016666666666666666
+L2_z_bce,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_z_bce,mimic_internal,original,js,non-empty reports,95,200,0.006666666666666667
+L2_z_bce,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_z_bce,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_z_bce,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.006666666666666667
+L2_z_bce,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L2_z_bce,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_z_bce,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_z_bce,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0033333333333333335
+L2_z_bce,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0033333333333333335
+L2_z_bce,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L2_z_bce,ptbxl_external,original,skl,all ECGs,95,200,0.9
+L2_z_bce,ptbxl_external,original,skl,non-empty reports,90,200,0.9966666666666667
+L2_z_bce,ptbxl_external,original,skl,non-empty reports,95,200,0.8466666666666667
+L2_z_bce,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_z_bce,ptbxl_external,original,js,all ECGs,95,200,1.0
+L2_z_bce,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L2_z_bce,ptbxl_external,original,js,non-empty reports,95,200,1.0
+L2_z_bce,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.25666666666666665
+L2_z_bce,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.03333333333333333
+L2_z_bce,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L2_z_bce,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.83
+L2_z_bce,ptbxl_external,half reports missing,js,all ECGs,90,200,0.9433333333333334
+L2_z_bce,ptbxl_external,half reports missing,js,all ECGs,95,200,0.8366666666666667
+L2_z_bce,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L2_z_bce,ptbxl_external,half reports missing,js,non-empty reports,95,200,1.0
+L2_v1_masquage,mimic_internal,original,skl,all ECGs,90,200,0.0
+L2_v1_masquage,mimic_internal,original,skl,all ECGs,95,200,0.0
+L2_v1_masquage,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L2_v1_masquage,mimic_internal,original,skl,non-empty reports,95,200,0.0033333333333333335
+L2_v1_masquage,mimic_internal,original,js,all ECGs,90,200,0.0033333333333333335
+L2_v1_masquage,mimic_internal,original,js,all ECGs,95,200,0.0
+L2_v1_masquage,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L2_v1_masquage,mimic_internal,original,js,non-empty reports,95,200,0.006666666666666667
+L2_v1_masquage,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L2_v1_masquage,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L2_v1_masquage,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.01
+L2_v1_masquage,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L2_v1_masquage,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L2_v1_masquage,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L2_v1_masquage,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0
+L2_v1_masquage,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L2_v1_masquage,ptbxl_external,original,skl,all ECGs,90,200,0.9833333333333333
+L2_v1_masquage,ptbxl_external,original,skl,all ECGs,95,200,0.9833333333333333
+L2_v1_masquage,ptbxl_external,original,skl,non-empty reports,90,200,0.9333333333333333
+L2_v1_masquage,ptbxl_external,original,skl,non-empty reports,95,200,0.9533333333333334
+L2_v1_masquage,ptbxl_external,original,js,all ECGs,90,200,1.0
+L2_v1_masquage,ptbxl_external,original,js,all ECGs,95,200,0.9566666666666667
+L2_v1_masquage,ptbxl_external,original,js,non-empty reports,90,200,0.9933333333333333
+L2_v1_masquage,ptbxl_external,original,js,non-empty reports,95,200,0.8633333333333333
+L2_v1_masquage,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.04666666666666667
+L2_v1_masquage,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.21
+L2_v1_masquage,ptbxl_external,half reports missing,skl,non-empty reports,90,200,0.9333333333333333
+L2_v1_masquage,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.95
+L2_v1_masquage,ptbxl_external,half reports missing,js,all ECGs,90,200,0.15333333333333332
+L2_v1_masquage,ptbxl_external,half reports missing,js,all ECGs,95,200,0.09666666666666666
+L2_v1_masquage,ptbxl_external,half reports missing,js,non-empty reports,90,200,0.9866666666666667
+L2_v1_masquage,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.8633333333333333
+L3_concat,mimic_internal,original,skl,all ECGs,90,200,0.0033333333333333335
+L3_concat,mimic_internal,original,skl,all ECGs,95,200,0.0
+L3_concat,mimic_internal,original,skl,non-empty reports,90,200,0.013333333333333334
+L3_concat,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L3_concat,mimic_internal,original,js,all ECGs,90,200,0.0033333333333333335
+L3_concat,mimic_internal,original,js,all ECGs,95,200,0.0
+L3_concat,mimic_internal,original,js,non-empty reports,90,200,0.016666666666666666
+L3_concat,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L3_concat,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_concat,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_concat,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0
+L3_concat,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L3_concat,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_concat,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_concat,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0
+L3_concat,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L3_concat,ptbxl_external,original,skl,all ECGs,90,200,0.05
+L3_concat,ptbxl_external,original,skl,all ECGs,95,200,0.0
+L3_concat,ptbxl_external,original,skl,non-empty reports,90,200,0.006666666666666667
+L3_concat,ptbxl_external,original,skl,non-empty reports,95,200,0.0
+L3_concat,ptbxl_external,original,js,all ECGs,90,200,0.49333333333333335
+L3_concat,ptbxl_external,original,js,all ECGs,95,200,0.0
+L3_concat,ptbxl_external,original,js,non-empty reports,90,200,0.17333333333333334
+L3_concat,ptbxl_external,original,js,non-empty reports,95,200,0.0
+L3_concat,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.0
+L3_concat,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.0
+L3_concat,ptbxl_external,half reports missing,skl,non-empty reports,90,200,0.0033333333333333335
+L3_concat,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.0
+L3_concat,ptbxl_external,half reports missing,js,all ECGs,90,200,0.0
+L3_concat,ptbxl_external,half reports missing,js,all ECGs,95,200,0.0
+L3_concat,ptbxl_external,half reports missing,js,non-empty reports,90,200,0.10666666666666667
+L3_concat,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.0
+L3_concat_s1,mimic_internal,original,skl,all ECGs,90,200,0.0033333333333333335
+L3_concat_s1,mimic_internal,original,skl,all ECGs,95,200,0.0
+L3_concat_s1,mimic_internal,original,skl,non-empty reports,90,200,0.01
+L3_concat_s1,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L3_concat_s1,mimic_internal,original,js,all ECGs,90,200,0.0
+L3_concat_s1,mimic_internal,original,js,all ECGs,95,200,0.0033333333333333335
+L3_concat_s1,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L3_concat_s1,mimic_internal,original,js,non-empty reports,95,200,0.0
+L3_concat_s1,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_concat_s1,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_concat_s1,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0033333333333333335
+L3_concat_s1,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.006666666666666667
+L3_concat_s1,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_concat_s1,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_concat_s1,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0
+L3_concat_s1,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0033333333333333335
+L3_concat_s1,ptbxl_external,original,skl,all ECGs,90,200,0.006666666666666667
+L3_concat_s1,ptbxl_external,original,skl,all ECGs,95,200,0.0
+L3_concat_s1,ptbxl_external,original,skl,non-empty reports,90,200,0.0
+L3_concat_s1,ptbxl_external,original,skl,non-empty reports,95,200,0.0
+L3_concat_s1,ptbxl_external,original,js,all ECGs,90,200,0.6366666666666667
+L3_concat_s1,ptbxl_external,original,js,all ECGs,95,200,0.0033333333333333335
+L3_concat_s1,ptbxl_external,original,js,non-empty reports,90,200,0.23
+L3_concat_s1,ptbxl_external,original,js,non-empty reports,95,200,0.0
+L3_concat_s1,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.0
+L3_concat_s1,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.0
+L3_concat_s1,ptbxl_external,half reports missing,skl,non-empty reports,90,200,0.0
+L3_concat_s1,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.0
+L3_concat_s1,ptbxl_external,half reports missing,js,all ECGs,90,200,0.0
+L3_concat_s1,ptbxl_external,half reports missing,js,all ECGs,95,200,0.0
+L3_concat_s1,ptbxl_external,half reports missing,js,non-empty reports,90,200,0.2833333333333333
+L3_concat_s1,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.0
+L3_concat_s2,mimic_internal,original,skl,all ECGs,90,200,0.0033333333333333335
+L3_concat_s2,mimic_internal,original,skl,all ECGs,95,200,0.0
+L3_concat_s2,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L3_concat_s2,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L3_concat_s2,mimic_internal,original,js,all ECGs,90,200,0.01
+L3_concat_s2,mimic_internal,original,js,all ECGs,95,200,0.0
+L3_concat_s2,mimic_internal,original,js,non-empty reports,90,200,0.013333333333333334
+L3_concat_s2,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L3_concat_s2,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_concat_s2,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_concat_s2,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0033333333333333335
+L3_concat_s2,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L3_concat_s2,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_concat_s2,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_concat_s2,mimic_internal,half reports missing,js,non-empty reports,90,200,0.006666666666666667
+L3_concat_s2,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0033333333333333335
+L3_concat_s2,ptbxl_external,original,skl,all ECGs,90,200,0.04
+L3_concat_s2,ptbxl_external,original,skl,all ECGs,95,200,0.0
+L3_concat_s2,ptbxl_external,original,skl,non-empty reports,90,200,0.0033333333333333335
+L3_concat_s2,ptbxl_external,original,skl,non-empty reports,95,200,0.0
+L3_concat_s2,ptbxl_external,original,js,all ECGs,90,200,0.6233333333333333
+L3_concat_s2,ptbxl_external,original,js,all ECGs,95,200,0.0033333333333333335
+L3_concat_s2,ptbxl_external,original,js,non-empty reports,90,200,0.23666666666666666
+L3_concat_s2,ptbxl_external,original,js,non-empty reports,95,200,0.0
+L3_concat_s2,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.0
+L3_concat_s2,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.0
+L3_concat_s2,ptbxl_external,half reports missing,skl,non-empty reports,90,200,0.006666666666666667
+L3_concat_s2,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.0
+L3_concat_s2,ptbxl_external,half reports missing,js,all ECGs,90,200,0.0
+L3_concat_s2,ptbxl_external,half reports missing,js,all ECGs,95,200,0.0
+L3_concat_s2,ptbxl_external,half reports missing,js,non-empty reports,90,200,0.15666666666666668
+L3_concat_s2,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.0
+L3_late,mimic_internal,original,skl,all ECGs,90,200,0.006666666666666667
+L3_late,mimic_internal,original,skl,all ECGs,95,200,0.0033333333333333335
+L3_late,mimic_internal,original,skl,non-empty reports,90,200,0.0
+L3_late,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L3_late,mimic_internal,original,js,all ECGs,90,200,0.01
+L3_late,mimic_internal,original,js,all ECGs,95,200,0.0
+L3_late,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L3_late,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L3_late,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_late,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_late,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.01
+L3_late,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0
+L3_late,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_late,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_late,mimic_internal,half reports missing,js,non-empty reports,90,200,0.013333333333333334
+L3_late,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L3_late,ptbxl_external,original,skl,all ECGs,90,200,0.0
+L3_late,ptbxl_external,original,skl,all ECGs,95,200,0.0
+L3_late,ptbxl_external,original,skl,non-empty reports,90,200,0.0
+L3_late,ptbxl_external,original,skl,non-empty reports,95,200,0.0
+L3_late,ptbxl_external,original,js,all ECGs,90,200,0.0
+L3_late,ptbxl_external,original,js,all ECGs,95,200,0.0
+L3_late,ptbxl_external,original,js,non-empty reports,90,200,0.0
+L3_late,ptbxl_external,original,js,non-empty reports,95,200,0.0
+L3_late,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.0
+L3_late,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.0
+L3_late,ptbxl_external,half reports missing,skl,non-empty reports,90,200,0.0
+L3_late,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.0
+L3_late,ptbxl_external,half reports missing,js,all ECGs,90,200,0.0
+L3_late,ptbxl_external,half reports missing,js,all ECGs,95,200,0.0
+L3_late,ptbxl_external,half reports missing,js,non-empty reports,90,200,0.0
+L3_late,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.0
+L3_late_s1,mimic_internal,original,skl,all ECGs,90,200,0.01
+L3_late_s1,mimic_internal,original,skl,all ECGs,95,200,0.0033333333333333335
+L3_late_s1,mimic_internal,original,skl,non-empty reports,90,200,0.006666666666666667
+L3_late_s1,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L3_late_s1,mimic_internal,original,js,all ECGs,90,200,0.0033333333333333335
+L3_late_s1,mimic_internal,original,js,all ECGs,95,200,0.006666666666666667
+L3_late_s1,mimic_internal,original,js,non-empty reports,90,200,0.0
+L3_late_s1,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L3_late_s1,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_late_s1,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_late_s1,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.013333333333333334
+L3_late_s1,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0
+L3_late_s1,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_late_s1,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_late_s1,mimic_internal,half reports missing,js,non-empty reports,90,200,0.01
+L3_late_s1,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0033333333333333335
+L3_late_s1,ptbxl_external,original,skl,all ECGs,90,200,0.0
+L3_late_s1,ptbxl_external,original,skl,all ECGs,95,200,0.0
+L3_late_s1,ptbxl_external,original,skl,non-empty reports,90,200,0.0
+L3_late_s1,ptbxl_external,original,skl,non-empty reports,95,200,0.0
+L3_late_s1,ptbxl_external,original,js,all ECGs,90,200,0.0033333333333333335
+L3_late_s1,ptbxl_external,original,js,all ECGs,95,200,0.0
+L3_late_s1,ptbxl_external,original,js,non-empty reports,90,200,0.0
+L3_late_s1,ptbxl_external,original,js,non-empty reports,95,200,0.0
+L3_late_s1,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.0
+L3_late_s1,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.0
+L3_late_s1,ptbxl_external,half reports missing,skl,non-empty reports,90,200,0.0
+L3_late_s1,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.0
+L3_late_s1,ptbxl_external,half reports missing,js,all ECGs,90,200,0.0
+L3_late_s1,ptbxl_external,half reports missing,js,all ECGs,95,200,0.0
+L3_late_s1,ptbxl_external,half reports missing,js,non-empty reports,90,200,0.0
+L3_late_s1,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.0
+L3_late_s2,mimic_internal,original,skl,all ECGs,90,200,0.006666666666666667
+L3_late_s2,mimic_internal,original,skl,all ECGs,95,200,0.0
+L3_late_s2,mimic_internal,original,skl,non-empty reports,90,200,0.006666666666666667
+L3_late_s2,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L3_late_s2,mimic_internal,original,js,all ECGs,90,200,0.006666666666666667
+L3_late_s2,mimic_internal,original,js,all ECGs,95,200,0.0033333333333333335
+L3_late_s2,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L3_late_s2,mimic_internal,original,js,non-empty reports,95,200,0.0
+L3_late_s2,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_late_s2,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_late_s2,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0
+L3_late_s2,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0
+L3_late_s2,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_late_s2,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_late_s2,mimic_internal,half reports missing,js,non-empty reports,90,200,0.006666666666666667
+L3_late_s2,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0033333333333333335
+L3_late_s2,ptbxl_external,original,skl,all ECGs,90,200,0.0
+L3_late_s2,ptbxl_external,original,skl,all ECGs,95,200,0.0
+L3_late_s2,ptbxl_external,original,skl,non-empty reports,90,200,0.0
+L3_late_s2,ptbxl_external,original,skl,non-empty reports,95,200,0.0
+L3_late_s2,ptbxl_external,original,js,all ECGs,90,200,0.0
+L3_late_s2,ptbxl_external,original,js,all ECGs,95,200,0.0
+L3_late_s2,ptbxl_external,original,js,non-empty reports,90,200,0.0
+L3_late_s2,ptbxl_external,original,js,non-empty reports,95,200,0.0
+L3_late_s2,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.0
+L3_late_s2,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.0
+L3_late_s2,ptbxl_external,half reports missing,skl,non-empty reports,90,200,0.0
+L3_late_s2,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.0
+L3_late_s2,ptbxl_external,half reports missing,js,all ECGs,90,200,0.0
+L3_late_s2,ptbxl_external,half reports missing,js,all ECGs,95,200,0.0
+L3_late_s2,ptbxl_external,half reports missing,js,non-empty reports,90,200,0.0
+L3_late_s2,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.0
+L3_cls_attention,mimic_internal,original,skl,all ECGs,90,200,0.0
+L3_cls_attention,mimic_internal,original,skl,all ECGs,95,200,0.0033333333333333335
+L3_cls_attention,mimic_internal,original,skl,non-empty reports,90,200,0.0033333333333333335
+L3_cls_attention,mimic_internal,original,skl,non-empty reports,95,200,0.0
+L3_cls_attention,mimic_internal,original,js,all ECGs,90,200,0.0033333333333333335
+L3_cls_attention,mimic_internal,original,js,all ECGs,95,200,0.0
+L3_cls_attention,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L3_cls_attention,mimic_internal,original,js,non-empty reports,95,200,0.006666666666666667
+L3_cls_attention,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_cls_attention,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_cls_attention,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.01
+L3_cls_attention,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0033333333333333335
+L3_cls_attention,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_cls_attention,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_cls_attention,mimic_internal,half reports missing,js,non-empty reports,90,200,0.006666666666666667
+L3_cls_attention,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L3_cls_attention,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L3_cls_attention,ptbxl_external,original,skl,all ECGs,95,200,0.8566666666666667
+L3_cls_attention,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L3_cls_attention,ptbxl_external,original,skl,non-empty reports,95,200,0.7366666666666667
+L3_cls_attention,ptbxl_external,original,js,all ECGs,90,200,1.0
+L3_cls_attention,ptbxl_external,original,js,all ECGs,95,200,0.99
+L3_cls_attention,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L3_cls_attention,ptbxl_external,original,js,non-empty reports,95,200,0.9066666666666666
+L3_cls_attention,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.47333333333333333
+L3_cls_attention,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.04666666666666667
+L3_cls_attention,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L3_cls_attention,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.7166666666666667
+L3_cls_attention,ptbxl_external,half reports missing,js,all ECGs,90,200,0.7666666666666667
+L3_cls_attention,ptbxl_external,half reports missing,js,all ECGs,95,200,0.14
+L3_cls_attention,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L3_cls_attention,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.91
+L3_mesures_fiables,mimic_internal,original,skl,all ECGs,90,200,0.0033333333333333335
+L3_mesures_fiables,mimic_internal,original,skl,all ECGs,95,200,0.01
+L3_mesures_fiables,mimic_internal,original,skl,non-empty reports,90,200,0.006666666666666667
+L3_mesures_fiables,mimic_internal,original,skl,non-empty reports,95,200,0.006666666666666667
+L3_mesures_fiables,mimic_internal,original,js,all ECGs,90,200,0.0
+L3_mesures_fiables,mimic_internal,original,js,all ECGs,95,200,0.0
+L3_mesures_fiables,mimic_internal,original,js,non-empty reports,90,200,0.0033333333333333335
+L3_mesures_fiables,mimic_internal,original,js,non-empty reports,95,200,0.0033333333333333335
+L3_mesures_fiables,mimic_internal,half reports missing,skl,all ECGs,90,200,0.0
+L3_mesures_fiables,mimic_internal,half reports missing,skl,all ECGs,95,200,0.0
+L3_mesures_fiables,mimic_internal,half reports missing,skl,non-empty reports,90,200,0.0
+L3_mesures_fiables,mimic_internal,half reports missing,skl,non-empty reports,95,200,0.0
+L3_mesures_fiables,mimic_internal,half reports missing,js,all ECGs,90,200,0.0
+L3_mesures_fiables,mimic_internal,half reports missing,js,all ECGs,95,200,0.0
+L3_mesures_fiables,mimic_internal,half reports missing,js,non-empty reports,90,200,0.0033333333333333335
+L3_mesures_fiables,mimic_internal,half reports missing,js,non-empty reports,95,200,0.0
+L3_mesures_fiables,ptbxl_external,original,skl,all ECGs,90,200,1.0
+L3_mesures_fiables,ptbxl_external,original,skl,all ECGs,95,200,0.9866666666666667
+L3_mesures_fiables,ptbxl_external,original,skl,non-empty reports,90,200,1.0
+L3_mesures_fiables,ptbxl_external,original,skl,non-empty reports,95,200,0.99
+L3_mesures_fiables,ptbxl_external,original,js,all ECGs,90,200,1.0
+L3_mesures_fiables,ptbxl_external,original,js,all ECGs,95,200,0.99
+L3_mesures_fiables,ptbxl_external,original,js,non-empty reports,90,200,1.0
+L3_mesures_fiables,ptbxl_external,original,js,non-empty reports,95,200,0.9866666666666667
+L3_mesures_fiables,ptbxl_external,half reports missing,skl,all ECGs,90,200,0.38666666666666666
+L3_mesures_fiables,ptbxl_external,half reports missing,skl,all ECGs,95,200,0.20666666666666667
+L3_mesures_fiables,ptbxl_external,half reports missing,skl,non-empty reports,90,200,1.0
+L3_mesures_fiables,ptbxl_external,half reports missing,skl,non-empty reports,95,200,0.9666666666666667
+L3_mesures_fiables,ptbxl_external,half reports missing,js,all ECGs,90,200,0.69
+L3_mesures_fiables,ptbxl_external,half reports missing,js,all ECGs,95,200,0.35333333333333333
+L3_mesures_fiables,ptbxl_external,half reports missing,js,non-empty reports,90,200,1.0
+L3_mesures_fiables,ptbxl_external,half reports missing,js,non-empty reports,95,200,0.9933333333333333
